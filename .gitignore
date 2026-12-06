@@ -50,3 +50,6 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+
+# Impeccable OS-specific binary (downloaded on first run by launcher)
+.agents/skills/impeccable/scripts/bin/
